@@ -50,8 +50,7 @@ export default function HeadacheDecisionTree() {
       <p>
         <Tooltip content="Mild, bilateral 'hatband' pain with no aura">
           <strong>Tension-Type?</strong>
-        </Tooltip>{" "}
-        ➝{" "}
+        </Tooltip> ➝{" "}
         <Tooltip content="Use OTC analgesics, NSAIDs, limit use to avoid MOH">
           <span style={{ color: "blue" }}>Abortive: NSAID or Combo Analgesic</span>
         </Tooltip>
